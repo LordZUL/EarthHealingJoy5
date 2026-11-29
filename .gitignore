@@ -3,13 +3,13 @@
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
 .utmp/
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
 *.log
 
 # MemoryCaptures can get excessive in size.
@@ -73,3 +73,25 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+Assets/Packages/manifest.json
+Assets/Packages/packages-lock.json
+Assets/ProjectSettings/AudioManager.asset
+Assets/ProjectSettings/ClusterInputManager.asset
+Assets/ProjectSettings/DynamicsManager.asset
+Assets/ProjectSettings/EditorBuildSettings.asset
+Assets/ProjectSettings/EditorSettings.asset
+Assets/ProjectSettings/GraphicsSettings.asset
+Assets/ProjectSettings/InputManager.asset
+Assets/ProjectSettings/MemorySettings.asset
+Assets/ProjectSettings/MultiplayerManager.asset
+Assets/ProjectSettings/NavMeshAreas.asset
+Assets/ProjectSettings/PackageManagerSettings.asset
+Assets/ProjectSettings/Physics2DSettings.asset
+Assets/ProjectSettings/PresetManager.asset
+Assets/ProjectSettings/ProjectSettings.asset
+Assets/ProjectSettings/QualitySettings.asset
+Assets/ProjectSettings/TagManager.asset
+Assets/ProjectSettings/TimeManager.asset
+Assets/ProjectSettings/UnityConnectSettings.asset
+Assets/ProjectSettings/VersionControlSettings.asset
+Assets/ProjectSettings/VFXManager.asset
