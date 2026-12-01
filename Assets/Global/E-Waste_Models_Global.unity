@@ -31443,7 +31443,7 @@ Transform:
   m_GameObject: {fileID: 861376926}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.0063, y: 0.0034, z: 0}
+  m_LocalPosition: {x: -0.1018, y: 0.0034, z: 0}
   m_LocalScale: {x: 0.64115196, y: 0.64115196, z: 0.64115196}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44980,6 +44980,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.0034
       objectReference: {fileID: 0}
+    - target: {fileID: -3901992563441801604, guid: e5cf8242886391c4e8bd03656a139c7c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58822a0e1d3840f4cbce71aea876a8fc, type: 2}
     - target: {fileID: 919132149155446097, guid: e5cf8242886391c4e8bd03656a139c7c, type: 3}
       propertyPath: m_Name
       value: Ground
@@ -44989,10 +44993,11 @@ PrefabInstance:
       value: -0.007
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5006896997161344172, guid: e5cf8242886391c4e8bd03656a139c7c, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -200730832085733046, guid: e5cf8242886391c4e8bd03656a139c7c, type: 3}
-      insertIndex: 1
+      insertIndex: 0
       addedObject: {fileID: 861376927}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1863556470124028584, guid: e5cf8242886391c4e8bd03656a139c7c, type: 3}
