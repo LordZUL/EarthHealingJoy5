@@ -13426,6 +13426,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: AA_Battery (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.011
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0483
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.87377644
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.48632783
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447428106415870860, guid: 6b4cd38f4ba8799418713c5457069dbb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -58.199
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31932,6 +31956,18 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: bd7b5411244c3e74f9ec2249d1b6b86b, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2579950558477584752, guid: bd7b5411244c3e74f9ec2249d1b6b86b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.01673
+      objectReference: {fileID: 0}
+    - target: {fileID: -2579950558477584752, guid: bd7b5411244c3e74f9ec2249d1b6b86b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05072
+      objectReference: {fileID: 0}
+    - target: {fileID: -2579950558477584752, guid: bd7b5411244c3e74f9ec2249d1b6b86b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.02511
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: bd7b5411244c3e74f9ec2249d1b6b86b, type: 3}
       propertyPath: m_Name
