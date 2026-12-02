@@ -3,7 +3,42 @@ guid: dfc94f5b5d1e71a47a4c9237b77e65f0
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Backpack
+    second: {fileID: 2100000, guid: ba195327c802c134dbb5273d00873c2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ChangingMushroom
+    second: {fileID: 2100000, guid: 976a00ceb5b233246bed7aff83a4d600, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Moss
+    second: {fileID: 2100000, guid: 280095fb4b9cb1c42a03110d2486d4fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RedCap
+    second: {fileID: 2100000, guid: 2344bbfe3025a14488acb24664bc7a04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Scarf1
+    second: {fileID: 2100000, guid: 8237970504b0c4b45997608468005652, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SkinBase
+    second: {fileID: 2100000, guid: 15af09f32b789ee49bfa23034be3f5c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface4
+    second: {fileID: 2100000, guid: a3d6a849415344e40b63bf38290a2494, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
