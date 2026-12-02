@@ -139,10 +139,19 @@
             "id": "f9358b48-9135-4c1e-837a-833836770834",
             "actions": [
                 {
-                    "name": "New action",
-                    "type": "Button",
+                    "name": "Point",
+                    "type": "PassThrough",
                     "id": "7fa1f545-410e-443f-974c-6eb214e484c1",
-                    "expectedControlType": "",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Click",
+                    "type": "PassThrough",
+                    "id": "4ccfe559-3e41-4773-bcd4-8508cff396ce",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -152,11 +161,22 @@
                 {
                     "name": "",
                     "id": "d3d103ef-cff7-4f5d-9a78-01522e56b382",
-                    "path": "",
+                    "path": "<Mouse>/position",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Point",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0e9e6d5f-a466-494f-bc49-7dd9112104db",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
