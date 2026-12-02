@@ -9,6 +9,8 @@ public class MusicManager : MonoBehaviour
     private MusicLibrary musicLibrary;
     [SerializeField]
     private AudioSource musicSource;
+    [SerializeField, Range(0f, 1f)]
+    private float musicVolume = 0.1f;
 
     private Coroutine fadeRoutine;
 
@@ -38,7 +40,7 @@ public class MusicManager : MonoBehaviour
         while (percent < 1)
         {
             percent += Time.deltaTime * 1 / fadeDuration;
-            musicSource.volume = Mathf.Lerp(1f, 0, percent);
+            musicSource.volume = Mathf.Lerp(.2f, 0, percent);
             yield return null;
         }
 
@@ -49,8 +51,15 @@ public class MusicManager : MonoBehaviour
         while (percent < 1)
         {
             percent += Time.deltaTime * 1 / fadeDuration;
-            musicSource.volume = Mathf.Lerp(0, 1f, percent);
+            musicSource.volume = Mathf.Lerp(0, musicVolume, percent);
             yield return null;
         }
+    }
+
+    public void SetVolume(float volume)
+    {
+        musicVolume = volume;
+        if (musicSource != null && fadeRoutine == null)
+            musicSource.volume = musicVolume;
     }
 }
