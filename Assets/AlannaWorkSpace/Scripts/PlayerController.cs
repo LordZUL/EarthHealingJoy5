@@ -10,6 +10,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public bool hotSpot = false;
+    openPuzzle puzzle;
     public Rigidbody rb;
     public float speed, sensitivity, maxForce, jumpForce;
     private Vector2 _inputMove;
@@ -51,6 +52,13 @@ public class PlayerController : MonoBehaviour
         //moveDirection = camForward * _inputMove.y + camRight * _inputMove.x;
     }
 
+    public void onInteract(InputAction.CallbackContext context)
+    {
+        if (context.performed) 
+        {
+            puzzle.StartPuzzle();
+        }
+    }
     public void OnMove(InputAction.CallbackContext context)
     {
         //Debug.Log("Player moving!");

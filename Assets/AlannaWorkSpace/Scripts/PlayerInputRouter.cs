@@ -18,6 +18,11 @@ public class PlayerInputRouter : MonoBehaviour
         if (activeController != null) activeController.OnJump(context);
     }
 
+    public void OnInteract(InputAction.CallbackContext context)
+    {
+        if (activeController != null) activeController.onInteract(context);
+    }
+
     public void SetActive(PlayerController newController)
     {
         // Stop the old one from sliding with its last stored input
