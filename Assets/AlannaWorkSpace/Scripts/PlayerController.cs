@@ -54,7 +54,7 @@ public class PlayerController : MonoBehaviour
 
     public void onInteract(InputAction.CallbackContext context)
     {
-        if (context.performed && puzzle.indicator == true) 
+        if (context.performed && puzzle.indicator.activeSelf) 
         {
             puzzle.StartPuzzle();
         }
