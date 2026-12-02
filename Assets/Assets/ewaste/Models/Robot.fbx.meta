@@ -3,7 +3,77 @@ guid: 94f8826fc80ba8b488699e91aa619aea
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Default_Material
+    second: {fileID: 2100000, guid: 533a51374d01c094da9535909f4d8286, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface60
+    second: {fileID: 2100000, guid: 981e3a531fd16a7499e0be99cef2f990, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface61
+    second: {fileID: 2100000, guid: 0e9e5ee47613c294dbc2dbb139645d3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface62
+    second: {fileID: 2100000, guid: cc11e24d6eca06b4494913423cec4527, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface63
+    second: {fileID: 2100000, guid: a33e9bb5643e0954ca521eb85cdddef6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface64
+    second: {fileID: 2100000, guid: 178b42f70ccf3d84586aa3a71e116fc9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface66
+    second: {fileID: 2100000, guid: bcff1ea723a16364485d561e52d360f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface67
+    second: {fileID: 2100000, guid: 9c6f53f9423bbb647a537654c1885fb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface68
+    second: {fileID: 2100000, guid: 3e4a59d18e3e7c244bee0bd975d9dcfd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface69
+    second: {fileID: 2100000, guid: 6078614f0c686aa41ae70c25950808f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface70
+    second: {fileID: 2100000, guid: 3c01a19a970fea04ebf35738284c1326, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface71
+    second: {fileID: 2100000, guid: 304ddc4d14bcb4041a4df4aec75104c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface72
+    second: {fileID: 2100000, guid: c35495b2bd28f8f4c8b395f29b3cb632, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface73
+    second: {fileID: 2100000, guid: c08e9556965c75546a86e88b4f998392, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

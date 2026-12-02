@@ -450,7 +450,7 @@ Material:
     - _Tweak_transparency: 0
     - _UVDetail: 0
     - _UVSec: 0
-    - _Unlit_Intensity: 1.91
+    - _Unlit_Intensity: 1
     - _UseShadowThreshold: 0
     - _Use_1stAs2nd: 1
     - _Use_BaseAs1st: 0

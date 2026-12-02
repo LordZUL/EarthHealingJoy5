@@ -3,7 +3,47 @@ guid: 46e95c326d3aa1741a6f34fcd1d19ac4
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aiStandardSurface12
+    second: {fileID: 2100000, guid: a4ff3d346ff43a94db0489d091cdbcb4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface27
+    second: {fileID: 2100000, guid: 55d1acf77251b6d418bfd53dc965edae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface29
+    second: {fileID: 2100000, guid: 18b67b3e7e55f3343933cdf5949f15b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface30
+    second: {fileID: 2100000, guid: 53591d93d6a623547b0623f83d9c1c43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface31
+    second: {fileID: 2100000, guid: 2ce8d9ee2d72b57489013769d36fbdb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface32
+    second: {fileID: 2100000, guid: b4525636ce6776d4d8bb600a29bb064c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface33
+    second: {fileID: 2100000, guid: ea652e8b9975a4d43b6b3be6119d319c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__aiStandardSurface34
+    second: {fileID: 2100000, guid: 9d24bc1c6e6d6cc4eafb19f9352537f4, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
