@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 40417321}
   - component: {fileID: 40417320}
   - component: {fileID: 40417322}
+  - component: {fileID: 40417323}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -179,9 +180,9 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.46226418, g: 0.23980363, b: 0.21150768, a: 1}
-    m_HighlightedColor: {r: 0.8867924, g: 0.21333212, b: 0.21333212, a: 1}
-    m_PressedColor: {r: 0.2264151, g: 0.07155571, b: 0.07155571, a: 1}
+    m_NormalColor: {r: 0.8460174, g: 0.8773585, b: 0.8152813, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_PressedColor: {r: 0.22490232, g: 0.4245283, b: 0.1982467, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -251,6 +252,33 @@ MonoBehaviour:
             m_StringArgument: Click
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!114 &40417323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40417318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 2800000, guid: 4eea7aac70526e14ea9c383c5c6c3226, type: 3}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
 --- !u!1 &339472218
 GameObject:
   m_ObjectHideFlags: 0
@@ -747,7 +775,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -81, y: 245}
+  m_AnchoredPosition: {x: 276, y: 245}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &892462360
@@ -880,7 +908,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.71
+  m_Volume: 0.558
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -1128,6 +1156,7 @@ GameObject:
   - component: {fileID: 1035431112}
   - component: {fileID: 1035431111}
   - component: {fileID: 1035431113}
+  - component: {fileID: 1035431114}
   m_Layer: 5
   m_Name: Start
   m_TagString: Untagged
@@ -1152,7 +1181,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0024872, y: 63.677}
+  m_AnchoredPosition: {x: -0.0024872, y: 92}
   m_SizeDelta: {x: 335.4749, y: 127.3545}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1035431111
@@ -1176,9 +1205,9 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.46226418, g: 0.23980363, b: 0.21150768, a: 1}
-    m_HighlightedColor: {r: 0.8867924, g: 0.21333212, b: 0.21333212, a: 1}
-    m_PressedColor: {r: 0.2264151, g: 0.07155571, b: 0.07155571, a: 1}
+    m_NormalColor: {r: 0.80885404, g: 0.8679245, b: 0.7983268, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_PressedColor: {r: 0.33582026, g: 0.509434, b: 0.3244037, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -1248,6 +1277,33 @@ MonoBehaviour:
             m_StringArgument: Click
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!114 &1035431114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1035431109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 2800000, guid: 4eea7aac70526e14ea9c383c5c6c3226, type: 3}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
 --- !u!1 &1045863070
 GameObject:
   m_ObjectHideFlags: 0
@@ -1329,6 +1385,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MusicManager
   musicLibrary: {fileID: 1045863075}
   musicSource: {fileID: 962184538}
+  musicVolume: 0.3
 --- !u!114 &1045863075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1344,6 +1401,8 @@ MonoBehaviour:
   tracks:
   - trackName: MainMenuMusic
     clip: {fileID: 8300000, guid: 51ddde7b4e18a9848a8852bfdb05421d, type: 3}
+  - trackName: EwasteMusic
+    clip: {fileID: 8300000, guid: 24ce4d894fb0e12448eda05a2040ec8f, type: 3}
 --- !u!1 &1242382396
 GameObject:
   m_ObjectHideFlags: 0
@@ -1372,8 +1431,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 892462359}
   - {fileID: 1665618661}
+  - {fileID: 892462359}
   - {fileID: 1035431110}
   - {fileID: 40417319}
   m_Father: {fileID: 1974269617}
@@ -1609,7 +1668,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1665618661}
   - component: {fileID: 1665618663}
-  - component: {fileID: 1665618662}
+  - component: {fileID: 1665618664}
   m_Layer: 5
   m_Name: textBG
   m_TagString: Untagged
@@ -1626,7 +1685,7 @@ RectTransform:
   m_GameObject: {fileID: 1665618660}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.80002, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1242382397}
@@ -1636,36 +1695,6 @@ RectTransform:
   m_AnchoredPosition: {x: -0.0025024414, y: 0.0025024414}
   m_SizeDelta: {x: 0.0048828, y: 0.0050049}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1665618662
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665618660}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!222 &1665618663
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1674,6 +1703,33 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1665618660}
   m_CullTransparentMesh: 1
+--- !u!114 &1665618664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665618660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 2800000, guid: 653a7c6ac2eaed84ba2eab747bff4e7c, type: 3}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
 --- !u!1 &1674299956
 GameObject:
   m_ObjectHideFlags: 0
