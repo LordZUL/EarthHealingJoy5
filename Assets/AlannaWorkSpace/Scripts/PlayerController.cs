@@ -10,7 +10,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public bool hotSpot = false;
-    openPuzzle puzzle;
+    public openPuzzle puzzle;
     public Rigidbody rb;
     public float speed, sensitivity, maxForce, jumpForce;
     private Vector2 _inputMove;
@@ -54,7 +54,7 @@ public class PlayerController : MonoBehaviour
 
     public void onInteract(InputAction.CallbackContext context)
     {
-        if (context.performed) 
+        if (context.performed && puzzle.indicator == true) 
         {
             puzzle.StartPuzzle();
         }

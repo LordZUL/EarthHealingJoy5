@@ -34483,6 +34483,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hotSpot: 0
+  puzzle: {fileID: 512620398}
   rb: {fileID: 1146980453}
   speed: 1
   sensitivity: 0.1
