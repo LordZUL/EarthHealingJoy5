@@ -16,6 +16,7 @@ public class openPuzzle : MonoBehaviour
     {
         
     }
+    
 
     private void OnTriggerEnter(Collider other)
     {

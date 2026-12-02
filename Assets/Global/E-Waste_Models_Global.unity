@@ -34483,6 +34483,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hotSpot: 0
+  puzzle: {fileID: 512620398}
   rb: {fileID: 1146980453}
   speed: 1
   sensitivity: 0.1
@@ -46632,6 +46633,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: d42c6bcb-5e91-4333-ac61-b6d921517adf
     m_ActionName: 'Gameplay/SpecialAbility[/Keyboard/f]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1385483806}
+        m_TargetAssemblyTypeName: PlayerInputRouter, Assembly-CSharp
+        m_MethodName: OnInteract
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 2b79804a-09cc-49e7-8f2d-d7888c129921
+    m_ActionName: 'Gameplay/Interact[/Keyboard/e]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Gameplay
