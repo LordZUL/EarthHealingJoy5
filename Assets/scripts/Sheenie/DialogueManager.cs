@@ -9,12 +9,13 @@ public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
 
+    public AudioSource voiceSource;
     public Image characterIcon;
     public TextMeshProUGUI characterName;
     public TextMeshProUGUI dialogueArea;
     public Animator animator;
 
-    public float typingSpeed = 0.03f;
+    public float typingSpeed = 0.02f;
     public bool isDialogueActive = false;
 
     private Queue<DialogueLine> lines;
@@ -25,12 +26,10 @@ public class DialogueManager : MonoBehaviour
     {
         if (Instance == null) Instance = this;
         lines = new Queue<DialogueLine>();
+
+        if (voiceSource == null) voiceSource = GetComponent<AudioSource>();
     }
 
-    private void Start()
-    {
-        PlayState("hide");
-    }
 
     private void Update()
     {
@@ -74,12 +73,13 @@ public class DialogueManager : MonoBehaviour
 
     public void DisplayNextDialogueLine()
     {
-        // If still typing, finish the line instantly instead of skipping it
+        
         if (isTyping)
         {
             StopAllCoroutines();
             dialogueArea.text = currentLine.line;
             isTyping = false;
+
             return;
         }
 
@@ -98,6 +98,7 @@ public class DialogueManager : MonoBehaviour
         }
 
         StopAllCoroutines();
+        PlayVoice(currentLine);
         StartCoroutine(TypeSentence(currentLine));
     }
 
@@ -115,9 +116,23 @@ public class DialogueManager : MonoBehaviour
         isTyping = false;
     }
 
+    private void PlayVoice(DialogueLine line)
+    {
+        if (voiceSource == null) return;
+
+        voiceSource.Stop();              
+
+        if (line.voiceClip != null)
+        {
+            voiceSource.clip = line.voiceClip;
+            voiceSource.Play();
+        }
+    }
+
     private void EndDialogue()
     {
         isDialogueActive = false;
+        if (voiceSource != null) voiceSource.Stop();  
         PlayState("Hide");
     }
 }
