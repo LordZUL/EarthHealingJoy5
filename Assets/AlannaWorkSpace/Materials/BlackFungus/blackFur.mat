@@ -96,7 +96,7 @@ Material:
     m_Floats:
     - _AddPrecomputedVelocity: 0
     - _AlphaClip: 0
-    - _AlphaCutout: 0.1
+    - _AlphaCutout: 0.02
     - _AlphaToMask: 0
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
@@ -105,7 +105,7 @@ Material:
     - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
-    - _Density: 3
+    - _Density: 6
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DrawOrigPolygon: 1
@@ -113,7 +113,7 @@ Material:
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
     - _FaceNormalFactor: 0.13
-    - _FaceViewProdThresh: 0.1
+    - _FaceViewProdThresh: 0.15
     - _FinJointNum: 3
     - _FinLength: 0.002
     - _GlossMapScale: 1
@@ -141,7 +141,7 @@ Material:
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 1
-    - _TessFactor: 5
+    - _TessFactor: 8
     - _TessMaxDist: 10
     - _TessMinDist: 1
     - _UVSec: 0
@@ -149,9 +149,9 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 0
     m_Colors:
-    - _AmbientColor: {r: 0, g: 0, b: 0, a: 1}
+    - _AmbientColor: {r: 0.05, g: 0.05, b: 0.05, a: 1}
     - _BASE_COLOR: {r: 0, g: 0, b: 0, a: 1}
-    - _BaseColor: {r: 0, g: 0, b: 0, a: 1}
+    - _BaseColor: {r: 0.165, g: 0.165, b: 0.165, a: 1}
     - _BaseMove: {r: 0, g: -0.4, b: 0, a: 3}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EMISSION_COLOR: {r: 0, g: 0, b: 0, a: 0}
