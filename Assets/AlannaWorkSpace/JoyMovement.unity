@@ -369,6 +369,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hotSpot: 0
+  puzzle: {fileID: 0}
+  pick: {fileID: 0}
   rb: {fileID: 569649334}
   speed: 1
   sensitivity: 0.1
@@ -587,6 +589,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hotSpot: 0
+  puzzle: {fileID: 0}
+  pick: {fileID: 0}
   rb: {fileID: 627239756}
   speed: 5
   sensitivity: 0.1
@@ -724,6 +728,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hotSpot: 0
+  puzzle: {fileID: 0}
+  pick: {fileID: 0}
   rb: {fileID: 813505197}
   speed: 1
   sensitivity: 0.1
@@ -1406,6 +1412,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::movement
   hotSpot: 0
+  puzzle: {fileID: 0}
+  pick: {fileID: 0}
   rb: {fileID: 1115359983}
   speed: 5
   sensitivity: 0.1
@@ -1730,6 +1738,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1489581916
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.0598
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0088
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.3129
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
+      propertyPath: m_Name
+      value: BlackFungusReady
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7c1de33e77fe5ba4c9f115be1371c9b6, type: 3}
 --- !u!1001 &1535964550
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1880,3 +1945,4 @@ SceneRoots:
   - {fileID: 813505194}
   - {fileID: 1535964550}
   - {fileID: 1380307382}
+  - {fileID: 1489581916}
