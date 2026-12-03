@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
 {
     public bool hotSpot = false;
     public openPuzzle puzzle;
+    public pickUp pick;
     public Rigidbody rb;
     public float speed, sensitivity, maxForce, jumpForce;
     private Vector2 _inputMove;
@@ -57,6 +58,22 @@ public class PlayerController : MonoBehaviour
         if (context.performed && puzzle.indicator.activeSelf) 
         {
             puzzle.StartPuzzle();
+        }
+        if(context.performed)
+        {
+            float checkRadius = 1.5f;
+            Collider[] hits = Physics.OverlapSphere(transform.position, checkRadius);
+            foreach (Collider hit in hits)
+            {
+                if (hit.CompareTag("journal"))
+                {
+                    pick.pickUpJournal(hit);
+                }
+                if (hit.CompareTag("wire"))
+                {
+                    pick.pickUpWire(hit);
+                }
+            }
         }
     }
     public void OnMove(InputAction.CallbackContext context)
