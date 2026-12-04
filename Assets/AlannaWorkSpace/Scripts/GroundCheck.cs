@@ -8,31 +8,25 @@ public class GroundCheck : MonoBehaviour
     // when hit ground, grounded == true
     private void OnTriggerEnter(Collider other)
     {
-        //if object collided is ourself, exit
-        if (other.gameObject == playerController.gameObject)
-        {
-            return;
-        }
+        if (other.isTrigger) return;   // acid zone, puzzle zones etc. aren't ground
+        if (other.gameObject == playerController.gameObject) return;
         playerController.SetGrounded(true);
+        if (other.CompareTag("SafeStep")) playerController.safeContacts++;
     }
     // when leave ground, set to false
     private void OnTriggerExit(Collider other)
     {
-        //if object collided is ourself, exit
-        if (other.gameObject == playerController.gameObject)
-        {
-            return;
-        }
+        if (other.isTrigger) return;
+        if (other.gameObject == playerController.gameObject) return;
         playerController.SetGrounded(false);
+        if (other.CompareTag("SafeStep"))
+            playerController.safeContacts = Mathf.Max(0, playerController.safeContacts - 1);
     }
-    //while on ground, keep grounded = true
+
     private void OnTriggerStay(Collider other)
     {
-        //if object collided is ourself, exit
-        if (other.gameObject == playerController.gameObject)
-        {
-            return;
-        }
+        if (other.isTrigger) return;
+        if (other.gameObject == playerController.gameObject) return;
         playerController.SetGrounded(true);
     }
 }

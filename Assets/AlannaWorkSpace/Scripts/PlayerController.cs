@@ -9,6 +9,9 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    [HideInInspector] public int acidContacts;
+    [HideInInspector] public int safeContacts;
+    private Vector3 lastSafePos;
     public Animator animator;
     public bool hotSpot = false;
     public openPuzzle puzzle;
@@ -29,9 +32,7 @@ public class PlayerController : MonoBehaviour
     {
         if (animator != null)
         {
-            Vector3 flat = rb.linearVelocity;
-            flat.y = 0f;
-            animator.SetFloat("Speed", flat.magnitude);
+            animator.SetFloat("Speed", _inputMove.magnitude * speed);
         }
         //camera dir
         Vector3 camForward = cam.forward;
@@ -134,6 +135,22 @@ public class PlayerController : MonoBehaviour
         Vector3 currentVelocity = rb.linearVelocity;
         //Vector3 targetVelocity = new Vector3(_inputMove.x, 0.0f, _inputMove.y);
         Vector3 targetVelocity = moveDirection * speed;
+
+        bool inAcid = acidContacts > 0;
+        bool onSafe = safeContacts > 0;
+
+        if (!inAcid || onSafe)
+        {
+            lastSafePos = transform.position;          // remember where she was safe
+        }
+        else
+        {
+            // in acid without a safe object: only allow moving back toward safety
+            Vector3 toSafe = lastSafePos - transform.position;
+            toSafe.y = 0f;
+            if (Vector3.Dot(targetVelocity, toSafe) <= 0f)
+                targetVelocity = Vector3.zero;          // walk in place
+        }
         //targetVelocity *= speed;
 
         //align direction 
