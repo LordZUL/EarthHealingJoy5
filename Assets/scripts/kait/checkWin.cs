@@ -1,27 +1,24 @@
-using System.Data;
 using UnityEngine;
 using UnityEngine.Events;
 
 public class checkWin : MonoBehaviour
 {
-
     public GameObject winScreen;
     public UnityEvent onWin;
     bool notified;
     bool done;
 
-    ContextMenu("Test Win")]
-void TestWin()
+    [ContextMenu("Test Win")]
+    void TestWin()
     {
         onWin.Invoke();
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
         done = false;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (done == true)
