@@ -14,7 +14,8 @@ public class PlayerController : MonoBehaviour
     public openPuzzle puzzle;
     public pickUp pick;
     public Rigidbody rb;
-    public float speed, sensitivity, maxForce, jumpForce;
+    public float speed = 2;
+    public float sensitivity, maxForce, jumpForce;
     private Vector2 _inputMove;
     public bool grounded;
     //private float lookRotation;

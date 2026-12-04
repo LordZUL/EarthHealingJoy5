@@ -54,11 +54,12 @@ public class DuplicateAbility : MonoBehaviour
         router.SetActive(original);
         original.rb.isKinematic = false;
 
-        _active = false;
         sparks = false;
         yield return new WaitForSeconds(duration);
 
         Destroy(clone.gameObject);
+        _active = false;
+
 
     }
 }
