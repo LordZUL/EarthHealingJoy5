@@ -10,7 +10,7 @@ public class checkWin : MonoBehaviour
     bool notified;
     bool done;
 
-    ContextMenu("Test Win")]
+    [ContextMenu("Test Win")]
 void TestWin()
     {
         onWin.Invoke();
