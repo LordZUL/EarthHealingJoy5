@@ -6506,6 +6506,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phone_Ultra
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 46e95c326d3aa1741a6f34fcd1d19ac4, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     - target: {fileID: 6728133232810752280, guid: 46e95c326d3aa1741a6f34fcd1d19ac4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.0024
@@ -12887,6 +12891,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phone_Battery
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ad4ba43ab7278714482d6d7fd0898082, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -15765,6 +15773,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 4ef252c21cb05b94fbcd4f76bec0122c, type: 3}
       propertyPath: m_Name
       value: Tablet
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4ef252c21cb05b94fbcd4f76bec0122c, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     - target: {fileID: 3298086656049702563, guid: 4ef252c21cb05b94fbcd4f76bec0122c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21488,6 +21500,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tablet_Black
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 727dfa299bfa0cd41860aa5499f62c35, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22587,6 +22603,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Foldable_Tent
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c24506935f80e544ebc3abff98e815bf, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23561,6 +23581,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ad4ba43ab7278714482d6d7fd0898082, type: 3}
       propertyPath: m_Name
       value: Phone_Battery (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ad4ba43ab7278714482d6d7fd0898082, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -30340,6 +30364,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 20813e970a642664f89ddea4d41b4f9e, type: 3}
       propertyPath: m_Name
       value: Foldable_Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 20813e970a642664f89ddea4d41b4f9e, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     - target: {fileID: 8079640028043443441, guid: 20813e970a642664f89ddea4d41b4f9e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38644,6 +38672,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phone_Pro_Orange
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1aa7e918757103b4ea83af8792cff6e3, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -39865,6 +39897,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 42a797abb563ac948bc4d10681295c57, type: 3}
       propertyPath: m_Name
       value: Laptop_Battery
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 42a797abb563ac948bc4d10681295c57, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -54492,6 +54528,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phone_Pro
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c87f389adc55f9947938d56a2b73ff9f, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     - target: {fileID: 4576645153319484833, guid: c87f389adc55f9947938d56a2b73ff9f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.05205
@@ -55105,6 +55145,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b89236cf3a176a84d8ec6337172b1664, type: 3}
       propertyPath: m_Name
       value: Foldable_Closed
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b89236cf3a176a84d8ec6337172b1664, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -55863,6 +55907,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: d7d9a75b7389df8439f464779a76d1c3, type: 3}
       propertyPath: m_Name
       value: Laptop
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d7d9a75b7389df8439f464779a76d1c3, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     - target: {fileID: 2088267466089246676, guid: d7d9a75b7389df8439f464779a76d1c3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -61936,6 +61984,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phone_Ultra_White (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 264a3405a14403a4d82258eee0791a0d, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -62042,6 +62094,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 264a3405a14403a4d82258eee0791a0d, type: 3}
       propertyPath: m_Name
       value: Phone_Ultra_White
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 264a3405a14403a4d82258eee0791a0d, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -62411,6 +62467,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Foldable_Open_Blue
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b03887fbb2c23e9488ed50ed471c3519, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -62518,6 +62578,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: cb5ba418b6a409c43bc0811a17aaeb85, type: 3}
       propertyPath: m_Name
       value: Foldable_Open_Broken
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cb5ba418b6a409c43bc0811a17aaeb85, type: 3}
+      propertyPath: m_TagString
+      value: SafeStep
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
