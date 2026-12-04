@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class DuplicateAbility : MonoBehaviour
 {
     //ability only original have, because we dont have the duplicate to duplicate you know 
+    public PlayerController clonePrefab;
     public PlayerInputRouter router;
     public PlayerController original;
     public float duration = 5f;
@@ -37,10 +38,8 @@ public class DuplicateAbility : MonoBehaviour
         Vector3 spawnPos = original.transform.position + dir * Mathf.Max(dist, 0f);
         //Vector3 spawnPos = original.transform.position + original.transform.forward * spawnDistance;
 
-        PlayerController clone = Instantiate(
-            original,
-            spawnPos,
-            original.transform.rotation);
+        PlayerController clone = Instantiate( clonePrefab, spawnPos, original.transform.rotation);
+        clone.Cam = original.Cam;
 
         // 2. Freeze the original
         original.rb.linearVelocity = Vector3.zero;
@@ -55,11 +54,12 @@ public class DuplicateAbility : MonoBehaviour
         router.SetActive(original);
         original.rb.isKinematic = false;
 
-        _active = false;
         sparks = false;
         yield return new WaitForSeconds(duration);
 
         Destroy(clone.gameObject);
+        _active = false;
+
 
     }
 }
