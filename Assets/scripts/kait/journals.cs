@@ -41,7 +41,7 @@ public class journals : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void openJournals()
@@ -89,14 +89,27 @@ public class journals : MonoBehaviour
 
     public void closeJournal()
     {
+        Debug.Log("close clicked");
         journalOpen.SetActive(false);
-
+        Debug.Log("journalOpen = " + journalOpen.name + " | active now: " + journalOpen.activeSelf, journalOpen);
         gameplayMap.Enable();
         uiMap.Enable();
     }
 
+    /*public void closeJournal()
+    {
+        Debug.Log("close clicked");     // in closeJournal()
+        Debug.Log("next clicked");      // in nextPage()
+        Debug.Log("previous clicked");  // in previousPage()
+        journalOpen.SetActive(false);
+
+        gameplayMap.Enable();
+        uiMap.Enable();
+    }*/
+
     public void nextPage()
     {
+        Debug.Log("next clicked");      // in nextPage()
         switch (pageNum)
         {
             case 0:
@@ -151,6 +164,7 @@ public class journals : MonoBehaviour
 
     public void previousPage()
     {
+        Debug.Log("next clicked");      // in nextPage()
         switch (pageNum)
         {
             case 0:
@@ -199,7 +213,7 @@ public class journals : MonoBehaviour
         pageNum--;
         if (pageNum < 0)
         {
-            pageNum = 3;
+            pageNum = 2;
         }
     }
 }
