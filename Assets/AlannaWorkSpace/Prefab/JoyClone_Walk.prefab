@@ -272,7 +272,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.05, y: 0.1, z: 0.05}
+  m_Size: {x: 0.08, y: 0.1, z: 0.08}
   m_Center: {x: 0, y: 0.05, z: 0}
 --- !u!114 &4571356701281570597
 MonoBehaviour:
@@ -286,6 +286,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2fe38b44c9de4f49a69e5c630c9b5e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  acidContacts: 0
+  safeContacts: 0
   animator: {fileID: 1088225975175130779}
   hotSpot: 0
   puzzle: {fileID: 0}
