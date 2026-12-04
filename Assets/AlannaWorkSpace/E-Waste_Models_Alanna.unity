@@ -37883,11 +37883,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2fe38b44c9de4f49a69e5c630c9b5e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  animator: {fileID: 0}
   hotSpot: 0
   puzzle: {fileID: 512620398}
   pick: {fileID: 1385483809}
   rb: {fileID: 1146980453}
-  speed: 1
+  speed: 2
   sensitivity: 0.1
   maxForce: 1
   jumpForce: 2
@@ -51379,6 +51380,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d641902a2034b447a2d40954f497a2e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  clonePrefab: {fileID: 4571356701281570597, guid: 8fd02fd19b1cc814db8d2b7c4f114c04, type: 3}
   router: {fileID: 1385483806}
   original: {fileID: 1146980451}
   duration: 5

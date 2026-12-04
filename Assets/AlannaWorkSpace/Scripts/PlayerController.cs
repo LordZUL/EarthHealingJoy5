@@ -9,6 +9,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    public Animator animator;
     public bool hotSpot = false;
     public openPuzzle puzzle;
     public pickUp pick;
@@ -25,7 +26,12 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        
+        if (animator != null)
+        {
+            Vector3 flat = rb.linearVelocity;
+            flat.y = 0f;
+            animator.SetFloat("Speed", flat.magnitude);
+        }
         //camera dir
         Vector3 camForward = cam.forward;
         Vector3 camRight = cam.right;
@@ -51,11 +57,19 @@ public class PlayerController : MonoBehaviour
         var angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, _targetAngle, ref _currentVelocity, smoothTime);
         transform.rotation = Quaternion.Euler(0.0f, angle, 0.0f);
         //moveDirection = camForward * _inputMove.y + camRight * _inputMove.x;
+
+        
+    }
+
+    public Transform Cam
+    {
+        get { return cam; }
+        set { cam = value; }
     }
 
     public void onInteract(InputAction.CallbackContext context)
     {
-        if (context.performed && puzzle.indicator.activeSelf) 
+        if (context.performed && puzzle != null && puzzle.indicator.activeSelf) 
         {
             puzzle.StartPuzzle();
         }
