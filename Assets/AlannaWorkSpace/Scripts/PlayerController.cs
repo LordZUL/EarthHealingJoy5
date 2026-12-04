@@ -12,6 +12,14 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public int acidContacts;
     [HideInInspector] public int safeContacts;
     private Vector3 lastSafePos;
+
+    [Header("Acid forgiveness")]
+    [Tooltip("Seconds Joy can keep moving after stepping off a safe object (lets her cross small gaps).")]
+    public float safeGraceTime = 0.4f;
+    [Tooltip("How far around Joy's feet (world units) a SafeStep object still counts as being stood on.")]
+    public float safeSearchMargin = 0.3f;
+    private float lastSafeTime = -10f;
+    private Collider bodyCol;
     public Animator animator;
     public bool hotSpot = false;
     public openPuzzle puzzle;
@@ -27,6 +35,33 @@ public class PlayerController : MonoBehaviour
     private float _currentVelocity;
     public bool lockedDirection;
     private Vector3 moveDirection;
+
+    void Awake()
+    {
+        // Joy's solid body collider (the non-trigger one on this object)
+        foreach (Collider c in GetComponents<Collider>())
+            if (!c.isTrigger) { bodyCol = c; break; }
+    }
+
+    // true if any SafeStep collider is under/around Joy's feet
+    bool NearSafeStep()
+    {
+        if (bodyCol == null) return false;
+        Bounds b = bodyCol.bounds;
+        Vector3 center = new Vector3(b.center.x, b.min.y, b.center.z);
+        Vector3 half = new Vector3(b.extents.x + safeSearchMargin, safeSearchMargin, b.extents.z + safeSearchMargin);
+        Collider[] hits = Physics.OverlapBox(center, half, transform.rotation, ~0, QueryTriggerInteraction.Ignore);
+        foreach (Collider h in hits)
+        {
+            Transform t = h.transform;
+            while (t != null)
+            {
+                if (t.CompareTag("SafeStep")) return true;
+                t = t.parent;
+            }
+        }
+        return false;
+    }
 
     void Update()
     {
@@ -137,9 +172,11 @@ public class PlayerController : MonoBehaviour
         Vector3 targetVelocity = moveDirection * speed;
 
         bool inAcid = acidContacts > 0;
-        bool onSafe = safeContacts > 0;
+        bool onSafe = safeContacts > 0 || (inAcid && NearSafeStep());
+        if (onSafe) lastSafeTime = Time.time;
+        bool inGrace = Time.time - lastSafeTime < safeGraceTime;
 
-        if (!inAcid || onSafe)
+        if (!inAcid || onSafe || inGrace)
         {
             lastSafePos = transform.position;          // remember where she was safe
         }
