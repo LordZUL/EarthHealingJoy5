@@ -14441,7 +14441,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 15.8, y: 15.9}
+  m_AnchoredPosition: {x: 15.8, y: 44.5}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &329882738
@@ -15125,14 +15125,14 @@ RectTransform:
   m_GameObject: {fileID: 367159657}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.1646163, y: 4.7788715, z: 4.7788715}
+  m_LocalScale: {x: 1.6820886, y: 1.5504346, z: 2.5401137}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 858109888}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -442, y: -265}
+  m_AnchoredPosition: {x: -543.4, y: -127}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &367159659
@@ -21815,6 +21815,78 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &474258378
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 474258379}
+  - component: {fileID: 474258381}
+  - component: {fileID: 474258380}
+  m_Layer: 5
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &474258379
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474258378}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5.0734315, y: 5.0734315, z: 5.0734315}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1677490364}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -544, y: -765}
+  m_SizeDelta: {x: 46, y: 43}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &474258380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474258378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 2800000, guid: a654c567761540b4688b26ea16e3a4d4, type: 3}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &474258381
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474258378}
+  m_CullTransparentMesh: 1
 --- !u!1001 &475882873
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36942,7 +37014,7 @@ MonoBehaviour:
       dialogueLines:
       - character:
           name: Nameko
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: 'Hi Joy, I am so glad to see you again! We thought we lost you there
           for a second, after what happened...
 
@@ -36950,24 +37022,24 @@ MonoBehaviour:
         voiceClip: {fileID: 8300000, guid: 20705febb7555874d860c20d11a9dcda, type: 3}
       - character:
           name: Joy
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: 13fbd962625a9ad438dcf734276ab81f, type: 3}
         line: "Nameko! Yes, I\u2019m okay! But I need your help! Do you have any
           black fungus that you can give me so I can clear the radiation?\r\n"
         voiceClip: {fileID: 8300000, guid: 08df7296b779ee6499c0eb58aa8f6352, type: 3}
       - character:
           name: Nameko
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: "Oooo I think I might have some!! But it might be under all this garbage.
           It\u2019s been impossible to clean up by myself.\r\n"
         voiceClip: {fileID: 8300000, guid: a3477b771a5297f44a3e95d61bd2915b, type: 3}
       - character:
           name: Joy
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: 13fbd962625a9ad438dcf734276ab81f, type: 3}
         line: I can help you with that! What do you need me to do?
         voiceClip: {fileID: 8300000, guid: b6fce4ac4ebb2114c844b4a0dab8a7de, type: 3}
       - character:
           name: Nameko
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: "Really? Well I have a recycling robot, Mr. Robot, that needs repairs,
           but I\u2019ve been too distraught to fix it up myself after I received
           the news of what happened to the mushroom village. Could you help get it
@@ -36975,12 +37047,12 @@ MonoBehaviour:
         voiceClip: {fileID: 8300000, guid: 9eb6d3f5afc945443b31b6d992326089, type: 3}
       - character:
           name: Joy
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: 13fbd962625a9ad438dcf734276ab81f, type: 3}
         line: "Of course! \r\n"
         voiceClip: {fileID: 8300000, guid: 5e41ea4bf6a2899448b77e23674e9268, type: 3}
       - character:
           name: Nameko
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: "Ok great! Thank you Joy! \r\n"
         voiceClip: {fileID: 8300000, guid: 262f34c6f7306b2459b449a18dbcc885, type: 3}
     repeatDialogue: 0
@@ -36996,7 +37068,7 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: "Mr. Robot is over there, and you\u2019ll just have to find some
             extra red wires laying around to put him back together.\r\n"
           voiceClip: {fileID: 8300000, guid: 173de247ee28aa947884156469db730b, type: 3}
@@ -37006,7 +37078,7 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: 'There are a lot of dangers here though, so to get to Mr. Robot,
             I will teach you the power of electro-duplication! Go on, try it out! '
           voiceClip: {fileID: 8300000, guid: 78fea0632401a2d4c979c95642fedf92, type: 3}
@@ -37022,7 +37094,7 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: 'There are a lot of dangers here though, so to get to Mr. Robot,
             I will teach you the power of electro-duplication! Go on, try it out! '
           voiceClip: {fileID: 8300000, guid: 78fea0632401a2d4c979c95642fedf92, type: 3}
@@ -37032,7 +37104,7 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: 'You just gotta believe!... and visit live wires and press e! '
           voiceClip: {fileID: 8300000, guid: 44a0651e64ededd4887767b99e530c94, type: 3}
       repeatable: 1
@@ -37042,7 +37114,7 @@ MonoBehaviour:
       dialogueLines:
       - character:
           name: Nameko
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: 'Thanks Joy! I feel so much better that Mr. Robot has been fixed. And
           guess what Mr. Robot found!
 
@@ -37056,14 +37128,14 @@ MonoBehaviour:
       dialogueLines:
       - character:
           name: Joy
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: 13fbd962625a9ad438dcf734276ab81f, type: 3}
         line: 'Wow, thank you Nameko!
 
 '
         voiceClip: {fileID: 8300000, guid: d7305adb5f0b0364db308f75fb1bab15, type: 3}
       - character:
           name: ' Nameko'
-          icon: {fileID: 0}
+          icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
         line: ' No problem, I hope you can find enough! Now that you fixed up Mr
           Robot, I gotta help him continue cleaning up. Everyone''s gotta help out!
           but I wish you all the best on your journey.
@@ -37083,7 +37155,7 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: You just gotta believe!... and visit live wires and press e!
           voiceClip: {fileID: 8300000, guid: 44a0651e64ededd4887767b99e530c94, type: 3}
       repeatable: 1
@@ -37092,12 +37164,12 @@ MonoBehaviour:
         dialogueLines:
         - character:
             name: Joy
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: 13fbd962625a9ad438dcf734276ab81f, type: 3}
           line: Whatcha doing?
           voiceClip: {fileID: 8300000, guid: 33d395797b997744ab101c64e0e7a9ef, type: 3}
         - character:
             name: Nameko
-            icon: {fileID: 0}
+            icon: {fileID: 21300000, guid: a19b1f5004f266e49bd94f05835e3ddb, type: 3}
           line: "Oh I\u2019m busy busy busy! Mr Robot and I still gotta clean all
             this garbage up!"
           voiceClip: {fileID: 8300000, guid: 2a25c2c45f92f254fa8790c6b24addbe, type: 3}
@@ -41063,7 +41135,7 @@ RectTransform:
   m_GameObject: {fileID: 1200324051}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.79667, y: 0.79667, z: 0.79667}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 329882737}
@@ -41071,7 +41143,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 360.3, y: 141.5}
+  m_AnchoredPosition: {x: 363.51, y: 170.5}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1200324053
@@ -47208,14 +47280,14 @@ RectTransform:
   m_GameObject: {fileID: 1270277411}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.70833, y: 2.8436613, z: 0.70833}
+  m_LocalScale: {x: 0.4244761, y: 2.617391, z: 0.70833}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1081118241}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -329, y: 196}
+  m_AnchoredPosition: {x: -348, y: 177}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1270277414
@@ -62820,6 +62892,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 474258379}
   - {fileID: 858109888}
   - {fileID: 875391083}
   - {fileID: 1092214741}
