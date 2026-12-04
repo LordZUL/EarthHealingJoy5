@@ -3,7 +3,42 @@ guid: fbc1ba34c799be34e82e4b766a081219
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Necklace
+    second: {fileID: 2100000, guid: 367af3832a08ddb4395ee582b6e58ff0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OrangeCap
+    second: {fileID: 2100000, guid: e5440585c3bb77d4d95c958b623189b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Skin
+    second: {fileID: 2100000, guid: 7f59bd59471c65544af4e3850c9ecf6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: labcoat
+    second: {fileID: 2100000, guid: 7f98850c2a9127741a929fec34335a91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lightning
+    second: {fileID: 2100000, guid: 24dc5c71df7062c46a823a8eb2d93c6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: passWhite
+    second: {fileID: 2100000, guid: eb076a397c6e0db438450b902c554062, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shirt
+    second: {fileID: 2100000, guid: ba9d48740b9219d43816d986cf7e3c53, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
