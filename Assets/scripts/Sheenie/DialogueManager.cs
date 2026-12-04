@@ -9,6 +9,7 @@ public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
 
+    public PlayerController playerController;
     public TextMeshProUGUI hintText;
     public string continueHint = "Press Enter or Z to continue...";
     public string choiceHint = "Use mouse or number keys (1 or 2) to make a choice.";
@@ -49,6 +50,8 @@ public class DialogueManager : MonoBehaviour
 
     private void Update()
     {
+        playerController.enabled = !(isDialogueActive || choosing);
+
         if (!isDialogueActive || Keyboard.current == null) return;
 
         if (choosing) //keys for choosing
@@ -60,7 +63,8 @@ public class DialogueManager : MonoBehaviour
         //keys for con't the dia
         if (Keyboard.current.zKey.wasPressedThisFrame
             || Keyboard.current.enterKey.wasPressedThisFrame
-            || Keyboard.current.numpadEnterKey.wasPressedThisFrame)
+            || Keyboard.current.numpadEnterKey.wasPressedThisFrame
+            || (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame))
         {
             DisplayNextDialogueLine();
         }
@@ -116,6 +120,7 @@ public class DialogueManager : MonoBehaviour
 
     public void StartDialogue(Dialogue dialogue, System.Action finished = null)// 
     {
+        
         SetHint(continueHint);
         isDialogueActive = true;
         onFinished = finished;
@@ -203,9 +208,9 @@ public class DialogueManager : MonoBehaviour
         System.Action callback = onFinished;
         onFinished = null;
         isDialogueActive = false;
-
         if (callback != null) callback();
         if (!isDialogueActive) CloseBox();
+       
     }
 
     public void ShowChoices(List<string> labels, System.Action<int> picked)
