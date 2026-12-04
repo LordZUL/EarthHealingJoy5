@@ -36813,7 +36813,7 @@ MonoBehaviour:
   interactKey: 19
   promptUI: {fileID: 2077571014}
   playerTag: Player
-  startState: 3
+  startState: 0
   states:
   - stateName: 'State1: Introduction'
     oneTimeDialogue:
