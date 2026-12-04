@@ -46716,7 +46716,7 @@ Transform:
   m_GameObject: {fileID: 1396588117}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.97801095, z: -0, w: -0.20855375}
-  m_LocalPosition: {x: -4.514, y: 1.508, z: 1.374}
+  m_LocalPosition: {x: -5.027, y: 1.508, z: 1.145}
   m_LocalScale: {x: 0.8279757, y: 1.672325, z: 0.14116684}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -46871,7 +46871,7 @@ MonoBehaviour:
           I gotta help him continue cleaning up. Everyone''s gotta help out! but
           I wish you all the best on your journey.
 
-          
+
 
 '
         voiceClip: {fileID: 8300000, guid: 40228f316e71ece43b64eaa4740240f0, type: 3}
