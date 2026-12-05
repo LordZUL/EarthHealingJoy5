@@ -10,7 +10,7 @@ public class MusicManager : MonoBehaviour
     [SerializeField]
     private AudioSource musicSource;
     [SerializeField, Range(0f, 1f)]
-    private float musicVolume = 0.1f;
+    private float musicVolume = 0.05f;
 
     private Coroutine fadeRoutine;
 

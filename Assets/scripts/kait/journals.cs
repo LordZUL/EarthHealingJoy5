@@ -41,7 +41,7 @@ public class journals : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void openJournals()
@@ -199,7 +199,7 @@ public class journals : MonoBehaviour
         pageNum--;
         if (pageNum < 0)
         {
-            pageNum = 3;
+            pageNum = 2;
         }
     }
 }
