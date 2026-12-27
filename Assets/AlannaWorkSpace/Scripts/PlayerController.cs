@@ -12,6 +12,7 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public int acidContacts;
     [HideInInspector] public int safeContacts;
     private Vector3 lastSafePos;
+    public Animator animator_clone;
     public Animator animator;
     public bool hotSpot = false;
     public openPuzzle puzzle;
@@ -33,6 +34,10 @@ public class PlayerController : MonoBehaviour
         if (animator != null)
         {
             animator.SetFloat("Speed", _inputMove.magnitude * speed);
+        }
+        else if (animator_clone != null)
+        {
+            animator_clone.SetFloat("Speed", _inputMove.magnitude * speed);
         }
         //camera dir
         Vector3 camForward = cam.forward;

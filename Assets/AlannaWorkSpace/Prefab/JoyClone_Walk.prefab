@@ -288,7 +288,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   acidContacts: 0
   safeContacts: 0
-  animator: {fileID: 1088225975175130779}
+  animator_clone: {fileID: 1088225975175130779}
+  animator: {fileID: 0}
   hotSpot: 0
   puzzle: {fileID: 0}
   pick: {fileID: 0}
