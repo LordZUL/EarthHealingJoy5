@@ -6724,6 +6724,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Joy_Walk
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 534fea13f619e4a498a6bf4985f47b23, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: f3d7c627de744a64086b4316d6e48198, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31575,7 +31579,7 @@ MonoBehaviour:
   hotSpot: 0
   puzzle: {fileID: 512620398}
   pick: {fileID: 1385483809}
-  rb: {fileID: 1146980453}
+  rb: {fileID: 834088650}
   sensitivity: 0.1
   maxForce: 1
   jumpForce: 2
