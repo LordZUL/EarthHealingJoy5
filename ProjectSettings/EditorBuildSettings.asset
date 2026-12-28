@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/sheenieScenes/Main menu.unity
     guid: 5c30d2ef98ac6d1428e97220df8aac31
   - enabled: 1
-    path: Assets/Global/E-Waste_Models_Global.unity
+    path: Assets/Global/Scenes/E-Waste_Models_Global.unity
     guid: 3e2bcc798d13b254ab2f99085b05e11b
   - enabled: 0
     path: Assets/Scenes/chrisScences/E-Waste_Models_Christian.unity
