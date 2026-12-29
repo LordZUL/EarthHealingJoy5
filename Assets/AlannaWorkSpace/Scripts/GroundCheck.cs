@@ -3,6 +3,15 @@ using UnityEngine;
 public class GroundCheck : MonoBehaviour
 {
     public PlayerController playerController;
+    void Awake()
+    {
+        if (playerController == null)
+            playerController = GetComponentInParent<PlayerController>();
+
+        if (playerController == null)
+            Debug.LogError("GroundCheck has no PlayerController on " + name, this);
+    }
+
 
     //public float maxSlopeAngle = 30f;
     // when hit ground, grounded == true

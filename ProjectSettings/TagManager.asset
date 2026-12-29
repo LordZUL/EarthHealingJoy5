@@ -10,6 +10,7 @@ TagManager:
   - journal
   - SafeStep
   - clone
+  - AcidCollider
   layers:
   - Default
   - TransparentFX
