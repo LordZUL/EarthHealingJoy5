@@ -9,6 +9,7 @@ TagManager:
   - wire
   - journal
   - SafeStep
+  - clone
   layers:
   - Default
   - TransparentFX
