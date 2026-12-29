@@ -295,6 +295,7 @@ GameObject:
   m_Component:
   - component: {fileID: 12369329}
   - component: {fileID: 12369330}
+  - component: {fileID: 12369331}
   m_Layer: 0
   m_Name: GameObject (1)
   m_TagString: AcidCollider
@@ -338,6 +339,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &12369331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12369328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &13483491
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13618,6 +13631,7 @@ GameObject:
   m_Component:
   - component: {fileID: 246092788}
   - component: {fileID: 246092789}
+  - component: {fileID: 246092790}
   m_Layer: 0
   m_Name: GameObject (8)
   m_TagString: AcidCollider
@@ -13661,6 +13675,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &246092790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246092787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &249920953
 GameObject:
   m_ObjectHideFlags: 0
@@ -21912,6 +21938,7 @@ GameObject:
   m_Component:
   - component: {fileID: 421899767}
   - component: {fileID: 421899768}
+  - component: {fileID: 421899769}
   m_Layer: 0
   m_Name: GameObject (3)
   m_TagString: AcidCollider
@@ -21955,6 +21982,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &421899769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421899766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &428866346
 GameObject:
   m_ObjectHideFlags: 0
@@ -27872,6 +27911,7 @@ GameObject:
   m_Component:
   - component: {fileID: 479469300}
   - component: {fileID: 479469299}
+  - component: {fileID: 479469301}
   m_Layer: 0
   m_Name: GameObject (10)
   m_TagString: AcidCollider
@@ -27915,6 +27955,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2104318180}
   m_LocalEulerAnglesHint: {x: 0, y: 41.789, z: 0}
+--- !u!114 &479469301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 479469298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &489145159
 GameObject:
   m_ObjectHideFlags: 0
@@ -28200,6 +28252,10 @@ PrefabInstance:
     - target: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
@@ -36393,6 +36449,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
       value: Collectible_Wires
@@ -44526,6 +44586,7 @@ GameObject:
   m_Component:
   - component: {fileID: 991954602}
   - component: {fileID: 991954603}
+  - component: {fileID: 991954604}
   m_Layer: 0
   m_Name: GameObject (4)
   m_TagString: AcidCollider
@@ -44569,6 +44630,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &991954604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 991954601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &994144799
 GameObject:
   m_ObjectHideFlags: 0
@@ -44895,6 +44968,7 @@ GameObject:
   m_Component:
   - component: {fileID: 999482945}
   - component: {fileID: 999482946}
+  - component: {fileID: 999482947}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: AcidCollider
@@ -44938,6 +45012,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &999482947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 999482944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &1001452645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -60242,6 +60328,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1319499908}
   - component: {fileID: 1319499909}
+  - component: {fileID: 1319499910}
   m_Layer: 0
   m_Name: GameObject (6)
   m_TagString: AcidCollider
@@ -60285,6 +60372,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1319499910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1319499907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1342028135
 GameObject:
   m_ObjectHideFlags: 0
@@ -63604,6 +63703,10 @@ PrefabInstance:
     - target: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
@@ -83409,6 +83512,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1812593072}
   - component: {fileID: 1812593073}
+  - component: {fileID: 1812593074}
   m_Layer: 0
   m_Name: GameObject (9)
   m_TagString: AcidCollider
@@ -83452,6 +83556,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1812593074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812593071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &1818349011
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -84012,6 +84128,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1833088122}
   - component: {fileID: 1833088123}
+  - component: {fileID: 1833088124}
   m_Layer: 0
   m_Name: GameObject (5)
   m_TagString: AcidCollider
@@ -84055,6 +84172,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1833088124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1833088121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1845093936
 GameObject:
   m_ObjectHideFlags: 0
@@ -84670,6 +84799,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
       value: Collectible_Wires
@@ -84698,6 +84831,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1920601009}
   - component: {fileID: 1920601010}
+  - component: {fileID: 1920601011}
   m_Layer: 0
   m_Name: GameObject (7)
   m_TagString: AcidCollider
@@ -84741,6 +84875,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1920601011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1920601008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1920837776
 GameObject:
   m_ObjectHideFlags: 0
@@ -91423,6 +91569,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2015702962}
   - component: {fileID: 2015702963}
+  - component: {fileID: 2015702964}
   m_Layer: 0
   m_Name: GameObject (2)
   m_TagString: AcidCollider
@@ -91466,6 +91613,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2015702964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2015702961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2762cd807e0354fb46202e82124bf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &2033408927
 GameObject:
   m_ObjectHideFlags: 0
@@ -98208,6 +98367,10 @@ PrefabInstance:
     - target: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
