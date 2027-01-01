@@ -1,7 +1,5 @@
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.SocialPlatforms.Impl;
 
 public class pickUp : MonoBehaviour
 {
@@ -12,50 +10,46 @@ public class pickUp : MonoBehaviour
 
     public journals journalHub;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        wires = 0;
-        wireNum.text = $"{wires}/5";
-    }
+        wires = Inventory.wireCount;
+        if (wireNum != null)
+        {
+            wireNum.text = $"{wires}/5";
+        }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+            if (journalHub == null) return;
+        if (Inventory.collected.Contains("journal0")) UnlockJournal(0);
+        if (Inventory.collected.Contains("journal1")) UnlockJournal(1);
+        if (Inventory.collected.Contains("journal2")) UnlockJournal(2);
     }
 
     public void pickUpWire(Collider wire)
     {
-        wire.gameObject.SetActive(false);
-        wires++;
+        wire.GetComponent<Collectible>().Collect();
+        wires = ++Inventory.wireCount;
         wireNum.text = $"{wires}/5";
         pickUpUI.SetActive(false);
     }
 
     public void pickUpJournal(Collider journal)
     {
-        journal.gameObject.SetActive(false);
-        journalIndicator.SetActive(true);
+        Debug.Log("Picking up journal " + journal.GetComponent<linkJournal>().journalNum);
+        int journalNum = journal.GetComponent<linkJournal>().journalNum;
+        journal.GetComponent<Collectible>().Collect();
         pickUpUI.SetActive(false);
 
-        int journalNum = journal.GetComponent<linkJournal>().journalNum;
-
-        switch (journalNum)
-        {
-            case 0:
-                journalHub.journ1Unlocked = true;
-                break;
-            case 1:
-                journalHub.journ2Unlocked = true;
-                break;
-            case 2:
-                journalHub.journ3Unlocked = true;
-                break;
-            default:
-                break;
-        }
-
+        Inventory.collected.Add("journal" + journalNum);
+        Inventory.newPage = true;
+        UnlockJournal(journalNum);
         journalHub.newPage = true;
+    }
+
+    void UnlockJournal(int num)
+    {
+        journalIndicator.SetActive(true);
+        if (num == 0) journalHub.journ1Unlocked = true;
+        if (num == 1) journalHub.journ2Unlocked = true;
+        if (num == 2) journalHub.journ3Unlocked = true;
     }
 }

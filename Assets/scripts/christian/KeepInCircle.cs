@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class KeepInCircle : MonoBehaviour
 {
-    public Transform center;   // drag pSphere11 or the floor disc here
-    public float radius = 5f;  // adjust to fit the edge
+    public Transform center;   
+    public float radius = 5f;  
 
     Rigidbody rb;
 
@@ -13,7 +13,6 @@ public class KeepInCircle : MonoBehaviour
     {
         Vector3 offset = rb.position - center.position;
         offset.y = 0f;
-        Debug.Log($"{name}: {offset.magnitude} / {radius}");
         if (offset.magnitude <= radius) return;
 
         Vector3 dir = offset.normalized;

@@ -12732,6 +12732,7 @@ GameObject:
   - component: {fileID: 175616205}
   - component: {fileID: 175616209}
   - component: {fileID: 175616210}
+  - component: {fileID: 175616211}
   m_Layer: 0
   m_Name: canadaJournal
   m_TagString: journal
@@ -12858,6 +12859,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::linkJournal
   journalNum: 1
+--- !u!114 &175616211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 175616204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!4 &194859314 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8162941957346671117, guid: 549cb4b0c2bfd384886bd5dbd55b5ad1, type: 3}
@@ -27891,6 +27905,7 @@ GameObject:
   - component: {fileID: 489145160}
   - component: {fileID: 489145164}
   - component: {fileID: 489145165}
+  - component: {fileID: 489145166}
   m_Layer: 0
   m_Name: ewasteJournal
   m_TagString: journal
@@ -28017,6 +28032,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::linkJournal
   journalNum: 0
+--- !u!114 &489145166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 489145159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1 &494925818
 GameObject:
   m_ObjectHideFlags: 0
@@ -28178,13 +28206,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 518054174}
   m_SourcePrefab: {fileID: 100100000, guid: e258c583977d8d14db12186d433f589f, type: 3}
 --- !u!4 &518054172 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
   m_PrefabInstance: {fileID: 518054171}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &518054173 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+  m_PrefabInstance: {fileID: 518054171}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &518054174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 518054173}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1001 &520619234
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36359,17 +36408,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4979471953695678517, guid: e258c583977d8d14db12186d433f589f, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
       value: Collectible_Wires
-      objectReference: {fileID: 0}
-    - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
-      propertyPath: m_TagString
-      value: wire
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -63555,13 +63596,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1543480026}
   m_SourcePrefab: {fileID: 100100000, guid: e258c583977d8d14db12186d433f589f, type: 3}
 --- !u!4 &1543480024 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
   m_PrefabInstance: {fileID: 1543480023}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1543480025 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+  m_PrefabInstance: {fileID: 1543480023}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1543480026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1543480025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1001 &1545528796
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -81078,6 +81140,7 @@ GameObject:
   - component: {fileID: 1736421525}
   - component: {fileID: 1736421529}
   - component: {fileID: 1736421530}
+  - component: {fileID: 1736421531}
   m_Layer: 0
   m_Name: mushroomJounal
   m_TagString: journal
@@ -81204,6 +81267,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::linkJournal
   journalNum: 2
+--- !u!114 &1736421531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736421524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1 &1737967867
 GameObject:
   m_ObjectHideFlags: 0
@@ -84709,7 +84785,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
-      value: Collectible_Wires
+      value: Collectible_Wires (3)
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_TagString
@@ -84718,13 +84794,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1915617847}
   m_SourcePrefab: {fileID: 100100000, guid: e258c583977d8d14db12186d433f589f, type: 3}
 --- !u!4 &1915617845 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
   m_PrefabInstance: {fileID: 1915617844}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1915617846 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+  m_PrefabInstance: {fileID: 1915617844}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1915617847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1915617846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1 &1920601008
 GameObject:
   m_ObjectHideFlags: 0
@@ -98351,7 +98448,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_Name
-      value: Collectible_Wires
+      value: Collectible_Wires (4)
       objectReference: {fileID: 0}
     - target: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
       propertyPath: m_TagString
@@ -98360,13 +98457,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2699065649812836754}
   m_SourcePrefab: {fileID: 100100000, guid: e258c583977d8d14db12186d433f589f, type: 3}
 --- !u!4 &2699065649812836752 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4976641064838088406, guid: e258c583977d8d14db12186d433f589f, type: 3}
   m_PrefabInstance: {fileID: 2699065649812836751}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2699065649812836753 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5646181336558050412, guid: e258c583977d8d14db12186d433f589f, type: 3}
+  m_PrefabInstance: {fileID: 2699065649812836751}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2699065649812836754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2699065649812836753}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de8862cb4e2bc86498036fd03c43f686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  isMold: 0
 --- !u!1001 &3047185265052855828
 PrefabInstance:
   m_ObjectHideFlags: 0

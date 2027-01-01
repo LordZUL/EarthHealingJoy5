@@ -4,5 +4,8 @@ using System.Collections.Generic;
 public static class Inventory
 {
     public static int moldCount;
+    public static int wireCount;
+
+    public static bool newPage;
     public static readonly HashSet<string> collected = new HashSet<string>();
 }

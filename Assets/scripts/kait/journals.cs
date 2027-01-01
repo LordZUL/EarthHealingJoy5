@@ -8,10 +8,16 @@ public class journals : MonoBehaviour
     public GameObject journal1;
     public GameObject journal2;
     public GameObject journal3;
+    public GameObject journal4;
+    public GameObject journal5;
+    public GameObject journal6;
 
     public bool journ1Unlocked;
     public bool journ2Unlocked;
     public bool journ3Unlocked;
+    public bool journ4Unlocked;
+    public bool journ5Unlocked;
+    public bool journ6Unlocked;
 
     public bool newPage;
     public bool noPages;
@@ -28,10 +34,13 @@ public class journals : MonoBehaviour
     void Start()
     {
         pageNum = 0;
-        journ1Unlocked = false;
-        journ2Unlocked = false;
-        journ3Unlocked = false;
-        newPage = false;
+        journ1Unlocked = Inventory.collected.Contains("journal0");
+        journ2Unlocked = Inventory.collected.Contains("journal1");
+        journ3Unlocked = Inventory.collected.Contains("journal2");
+        journ4Unlocked = Inventory.collected.Contains("journal3");
+        journ5Unlocked = Inventory.collected.Contains("journal4");
+        journ6Unlocked = Inventory.collected.Contains("journal5");
+        newPage = Inventory.newPage;
         noPages = true;
 
         gameplayMap = playerInput.actions.FindActionMap("Gameplay", throwIfNotFound: true);
@@ -41,7 +50,7 @@ public class journals : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        newPageInd.SetActive(Inventory.newPage);
     }
 
     public void openJournals()
@@ -82,6 +91,7 @@ public class journals : MonoBehaviour
 
         if (newPage)
         {
+            Inventory.newPage = false;
             newPageInd.SetActive(false);
             newPage = false;
         }
